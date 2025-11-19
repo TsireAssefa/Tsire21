@@ -1,0 +1,26 @@
+/*.navbar{
+  background-color: black;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+align-items: center;
+}
+.nav-items a{
+ padding: 10px;
+ text-decoration: none;
+ color: white;
+ size: 23px;
+}
+.hero-content{
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.hero-content div{
+  width: 50%;
+}
+.hero-image img{
+  height:200px;
+  width: 200px;
+}*/
